@@ -1,0 +1,72 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# environments
+.venv/
+venv/
+env/
+conda/
+*.egg-info/
+
+# medical data / arrays
+*.nii
+*.nii.gz
+*.npy
+*.npz
+*.mat
+*.mha
+*.mhd
+
+# checkpoints / weights
+*.pt
+*.pth
+*.pth.tar
+*.ckpt
+*.pkl
+*.h5
+
+# generated images / masks / outputs
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.bmp
+
+# logs / outputs
+log/
+logs/
+output/
+outputs/
+result/
+results/
+runs/
+wandb/
+tensorboard/
+checkpoints/
+weights/
+
+# common data folders
+data/
+dataset/
+datasets/
+images/
+masks/
+predictions/
+inference/
+test_results/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# secrets
+.env
+*.key
+id_rsa*
+id_ed25519*
